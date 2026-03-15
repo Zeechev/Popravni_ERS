@@ -1,0 +1,82 @@
+{
+  "Korisnici": [
+    {
+      "Id": 1773541805,
+      "KorisnickoIme": "ranko",
+      "Lozinka": "ranke123",
+      "ImePrezime": "ranko dabrovic",
+      "Uloga": 1
+    },
+    {
+      "Id": 1773541805,
+      "KorisnickoIme": "mario",
+      "Lozinka": "vreco123",
+      "ImePrezime": "Mario Vreco",
+      "Uloga": 0
+    },
+    {
+      "Id": 1773541805,
+      "KorisnickoIme": "aleksandar",
+      "Lozinka": "radnaskela123",
+      "ImePrezime": "Aleksandar Despotovic",
+      "Uloga": 0
+    }
+  ],
+  "Vozila": [
+    {
+      "Id": 1773541805,
+      "Registracija": "BG-852-PL",
+      "Marka": "Honda",
+      "Model": "Civic",
+      "Tip": 0,
+      "ProcenjenaCenaUsluge": 9500.0,
+      "Servisirano": false
+    },
+    {
+      "Id": 1773541867,
+      "Registracija": "NI-741-KJ",
+      "Marka": "Fiat",
+      "Model": "Ducato",
+      "Tip": 1,
+      "ProcenjenaCenaUsluge": 14000.0,
+      "Servisirano": false
+    },
+    {
+      "Id": 1773541916,
+      "Registracija": "NS-369-RT",
+      "Marka": "Kawasaki",
+      "Model": "Ninja 650",
+      "Tip": 2,
+      "ProcenjenaCenaUsluge": 7000.0,
+      "Servisirano": false
+    },
+    {
+      "Id": 1773541944,
+      "Registracija": "KR-258-ZX",
+      "Marka": "Toyota",
+      "Model": "Corolla",
+      "Tip": 0,
+      "ProcenjenaCenaUsluge": 8800.0,
+      "Servisirano": false
+    },
+    {
+      "Id": 1773541969,
+      "Registracija": "SU-963-PL",
+      "Marka": "Mercedes",
+      "Model": "Sprinter",
+      "Tip": 1,
+      "ProcenjenaCenaUsluge": 16000.0,
+      "Servisirano": false
+    },
+    {
+      "Id": 1773541998,
+      "Registracija": "NS-482-KM",
+      "Marka": "Yamaha",
+      "Model": "R1",
+      "Tip": 2,
+      "ProcenjenaCenaUsluge": 12000.0,
+      "Servisirano": false
+    }
+  ],
+  "Racuni": []
+}

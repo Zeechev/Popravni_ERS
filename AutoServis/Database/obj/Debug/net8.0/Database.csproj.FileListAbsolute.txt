@@ -1,0 +1,15 @@
+C:\Users\TSMLa\OneDrive\Radna površina\popravniProjekat\AutoServis\Database\bin\Debug\net8.0\Database.deps.json
+C:\Users\TSMLa\OneDrive\Radna površina\popravniProjekat\AutoServis\Database\bin\Debug\net8.0\Database.dll
+C:\Users\TSMLa\OneDrive\Radna površina\popravniProjekat\AutoServis\Database\bin\Debug\net8.0\Database.pdb
+C:\Users\TSMLa\OneDrive\Radna površina\popravniProjekat\AutoServis\Database\bin\Debug\net8.0\Domain.dll
+C:\Users\TSMLa\OneDrive\Radna površina\popravniProjekat\AutoServis\Database\bin\Debug\net8.0\Domain.pdb
+C:\Users\TSMLa\OneDrive\Radna površina\popravniProjekat\AutoServis\Database\obj\Debug\net8.0\Database.csproj.AssemblyReference.cache
+C:\Users\TSMLa\OneDrive\Radna površina\popravniProjekat\AutoServis\Database\obj\Debug\net8.0\Database.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\TSMLa\OneDrive\Radna površina\popravniProjekat\AutoServis\Database\obj\Debug\net8.0\Database.AssemblyInfoInputs.cache
+C:\Users\TSMLa\OneDrive\Radna površina\popravniProjekat\AutoServis\Database\obj\Debug\net8.0\Database.AssemblyInfo.cs
+C:\Users\TSMLa\OneDrive\Radna površina\popravniProjekat\AutoServis\Database\obj\Debug\net8.0\Database.csproj.CoreCompileInputs.cache
+C:\Users\TSMLa\OneDrive\Radna površina\popravniProjekat\AutoServis\Database\obj\Debug\net8.0\Database.csproj.Up2Date
+C:\Users\TSMLa\OneDrive\Radna površina\popravniProjekat\AutoServis\Database\obj\Debug\net8.0\Database.dll
+C:\Users\TSMLa\OneDrive\Radna površina\popravniProjekat\AutoServis\Database\obj\Debug\net8.0\refint\Database.dll
+C:\Users\TSMLa\OneDrive\Radna površina\popravniProjekat\AutoServis\Database\obj\Debug\net8.0\Database.pdb
+C:\Users\TSMLa\OneDrive\Radna površina\popravniProjekat\AutoServis\Database\obj\Debug\net8.0\ref\Database.dll

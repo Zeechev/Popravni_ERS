@@ -1,0 +1,198 @@
+2026-03-15 02:47:14 | INFO -> Korisnik pera je uspešno prijavljen.
+
+
+2026-03-15 02:47:20 | INFO -> Pregled svih vozila.
+
+
+2026-03-15 02:47:59 | INFO -> Vozilo 123 123 primljeno.
+
+
+2026-03-15 02:48:03 | INFO -> Pregled svih vozila.
+
+
+2026-03-15 02:48:23 | WARNING -> Pokušaj prijave korisnika marko nije uspeo.
+
+
+2026-03-15 02:48:26 | INFO -> Korisnik marko je uspešno prijavljen.
+
+
+2026-03-15 02:48:38 | INFO -> Servis završen za vozilo NS-123-AB, račun izdat.
+
+
+2026-03-15 02:48:57 | INFO -> Korisnik pera je uspešno prijavljen.
+
+
+2026-03-15 02:48:59 | INFO -> Pregled svih vozila.
+
+
+2026-03-15 02:50:07 | INFO -> Pregled svih vozila.
+
+
+2026-03-15 02:55:55 | WARNING -> Pokušaj prijave korisnika Davor nije uspeo.
+
+
+2026-03-15 02:56:51 | WARNING -> Pokušaj prijave korisnika davor nije uspeo.
+
+
+2026-03-15 02:57:13 | WARNING -> Pokušaj prijave korisnika davor nije uspeo.
+
+
+2026-03-15 02:57:18 | WARNING -> Pokušaj prijave korisnika jovan nije uspeo.
+
+
+2026-03-15 02:58:05 | WARNING -> Pokušaj prijave korisnika pera nije uspeo.
+
+
+2026-03-15 02:59:01 | INFO -> Korisnik pera je uspešno prijavljen.
+
+
+2026-03-15 02:59:04 | INFO -> Pregled svih vozila.
+
+
+2026-03-15 03:00:16 | INFO -> Korisnik pera je uspešno prijavljen.
+
+
+2026-03-15 03:00:18 | INFO -> Pregled svih vozila.
+
+
+2026-03-15 03:01:39 | INFO -> Korisnik pera je uspešno prijavljen.
+
+
+2026-03-15 03:01:40 | INFO -> Pregled svih vozila.
+
+
+2026-03-15 03:02:59 | INFO -> Korisnik pera je uspešno prijavljen.
+
+
+2026-03-15 03:03:24 | INFO -> Pregled svih vozila.
+
+
+2026-03-15 03:06:32 | INFO -> Korisnik pera je uspešno prijavljen.
+
+
+2026-03-15 03:06:34 | INFO -> Pregled svih vozila.
+
+
+2026-03-15 03:13:11 | INFO -> Korisnik ranko je uspešno prijavljen.
+
+
+2026-03-15 03:13:13 | INFO -> Pregled svih vozila.
+
+
+2026-03-15 03:16:09 | INFO -> Korisnik mario je uspešno prijavljen.
+
+
+2026-03-15 03:17:16 | INFO -> Korisnik aleksandar je uspešno prijavljen.
+
+
+2026-03-15 03:17:28 | INFO -> Korisnik ranko je uspešno prijavljen.
+
+
+2026-03-15 03:17:29 | INFO -> Pregled svih vozila.
+
+
+2026-03-15 03:18:57 | INFO -> Korisnik aleksandar je uspešno prijavljen.
+
+
+2026-03-15 03:20:08 | INFO -> Korisnik aleksandar je uspešno prijavljen.
+
+
+2026-03-15 03:21:43 | INFO -> Korisnik aleksandar je uspešno prijavljen.
+
+
+2026-03-15 03:27:06 | INFO -> Korisnik aleksandar je uspešno prijavljen.
+
+
+2026-03-15 03:28:53 | INFO -> Korisnik ranko je uspešno prijavljen.
+
+
+2026-03-15 03:29:10 | INFO -> Vozilo davor davor primljeno.
+
+
+2026-03-15 03:29:23 | WARNING -> Pokušaj prijave korisnika aleksandar nije uspeo.
+
+
+2026-03-15 03:29:30 | INFO -> Korisnik aleksandar je uspešno prijavljen.
+
+
+2026-03-15 03:30:11 | INFO -> Korisnik aleksandar je uspešno prijavljen.
+
+
+2026-03-15 03:30:29 | INFO -> Korisnik aleksandar je uspešno prijavljen.
+
+
+2026-03-15 03:31:11 | INFO -> Korisnik aleksandar je uspešno prijavljen.
+
+
+2026-03-15 03:31:36 | INFO -> Korisnik aleksandar je uspešno prijavljen.
+
+
+2026-03-15 03:32:02 | WARNING -> Pokušaj prijave korisnika aleksandar nije uspeo.
+
+
+2026-03-15 03:32:06 | INFO -> Korisnik aleksandar je uspešno prijavljen.
+
+
+2026-03-15 03:32:27 | INFO -> Korisnik aleksandar je uspešno prijavljen.
+
+
+2026-03-15 03:32:53 | WARNING -> Pokušaj prijave korisnika aleksandar nije uspeo.
+
+
+2026-03-15 03:32:57 | INFO -> Korisnik aleksandar je uspešno prijavljen.
+
+
+2026-03-15 03:33:21 | INFO -> Korisnik aleksandar je uspešno prijavljen.
+
+
+2026-03-15 03:33:50 | INFO -> Korisnik ranko je uspešno prijavljen.
+
+
+2026-03-15 03:33:52 | INFO -> Pregled svih vozila.
+
+
+2026-03-15 03:34:24 | INFO -> Korisnik aleksandar je uspešno prijavljen.
+
+
+2026-03-15 03:34:47 | INFO -> Korisnik ranko je uspešno prijavljen.
+
+
+2026-03-15 03:34:49 | INFO -> Pregled svih vozila.
+
+
+2026-03-15 03:36:18 | INFO -> Korisnik ranko je uspešno prijavljen.
+
+
+2026-03-15 03:36:20 | INFO -> Pregled svih vozila.
+
+
+2026-03-15 03:37:33 | INFO -> Korisnik ranko je uspešno prijavljen.
+
+
+2026-03-15 03:37:35 | INFO -> Pregled svih vozila.
+
+
+2026-03-15 03:39:41 | WARNING -> Pokušaj prijave korisnika aleksandar nije uspeo.
+
+
+2026-03-15 03:39:46 | INFO -> Korisnik aleksandar je uspešno prijavljen.
+
+
+2026-03-15 03:40:06 | INFO -> Korisnik aleksandar je uspešno prijavljen.
+
+
+2026-03-15 03:47:46 | WARNING -> Pokušaj prijave korisnika aleksandar nije uspeo.
+
+
+2026-03-15 03:47:50 | WARNING -> Pokušaj prijave korisnika aleksndar nije uspeo.
+
+
+2026-03-15 03:47:57 | INFO -> Korisnik aleksandar je uspešno prijavljen.
+
+
+2026-03-15 03:48:55 | WARNING -> Pokušaj prijave korisnika Aleksandar nije uspeo.
+
+
+2026-03-15 03:48:59 | INFO -> Korisnik aleksandar je uspešno prijavljen.
+
+

@@ -1,0 +1,720 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{827F0F67-8BCE-4C2E-A26C-639E9F7538F6}|Domain\\Domain.csproj|c:\\users\\tsmla\\onedrive\\radna povr\u0161ina\\popravniprojekat\\autoservis\\domain\\domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{827F0F67-8BCE-4C2E-A26C-639E9F7538F6}|Domain\\Domain.csproj|solutionrelative:domain\\domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E300DC7-9AB1-49B9-815F-A37B33EAC211}|ClassLibrary1\\Prezentacija.csproj|c:\\users\\tsmla\\onedrive\\radna povr\u0161ina\\popravniprojekat\\autoservis\\classlibrary1\\meniji\\mehanicarmeni.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E300DC7-9AB1-49B9-815F-A37B33EAC211}|ClassLibrary1\\Prezentacija.csproj|solutionrelative:classlibrary1\\meniji\\mehanicarmeni.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E300DC7-9AB1-49B9-815F-A37B33EAC211}|ClassLibrary1\\Prezentacija.csproj|c:\\users\\tsmla\\onedrive\\radna povr\u0161ina\\popravniprojekat\\autoservis\\classlibrary1\\meniji\\menadzermeni.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E300DC7-9AB1-49B9-815F-A37B33EAC211}|ClassLibrary1\\Prezentacija.csproj|solutionrelative:classlibrary1\\meniji\\menadzermeni.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6684F1E1-BB5D-4247-B232-4F5C7A19EF28}|Application\\Application.csproj|c:\\users\\tsmla\\onedrive\\radna povr\u0161ina\\popravniprojekat\\autoservis\\application\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6684F1E1-BB5D-4247-B232-4F5C7A19EF28}|Application\\Application.csproj|solutionrelative:application\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{827F0F67-8BCE-4C2E-A26C-639E9F7538F6}|Domain\\Domain.csproj|c:\\users\\tsmla\\onedrive\\radna povr\u0161ina\\popravniprojekat\\autoservis\\domain\\modeli\\vozilo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{827F0F67-8BCE-4C2E-A26C-639E9F7538F6}|Domain\\Domain.csproj|solutionrelative:domain\\modeli\\vozilo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79D9A417-FD25-4FC2-8D70-0ADF76F7D895}|Database\\Database.csproj|c:\\users\\tsmla\\onedrive\\radna povr\u0161ina\\popravniprojekat\\autoservis\\database\\repozitorijumi\\vozilorepozitorijum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79D9A417-FD25-4FC2-8D70-0ADF76F7D895}|Database\\Database.csproj|solutionrelative:database\\repozitorijumi\\vozilorepozitorijum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40EE9DC5-4BDF-460C-B0A2-940B57F261C1}|Services\\Services.csproj|c:\\users\\tsmla\\onedrive\\radna povr\u0161ina\\popravniprojekat\\autoservis\\services\\prijemserv\\prijemservis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40EE9DC5-4BDF-460C-B0A2-940B57F261C1}|Services\\Services.csproj|solutionrelative:services\\prijemserv\\prijemservis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79D9A417-FD25-4FC2-8D70-0ADF76F7D895}|Database\\Database.csproj|c:\\users\\tsmla\\onedrive\\radna povr\u0161ina\\popravniprojekat\\autoservis\\database\\bazapodataka\\jsonbp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79D9A417-FD25-4FC2-8D70-0ADF76F7D895}|Database\\Database.csproj|solutionrelative:database\\bazapodataka\\jsonbp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E300DC7-9AB1-49B9-815F-A37B33EAC211}|ClassLibrary1\\Prezentacija.csproj|c:\\users\\tsmla\\onedrive\\radna povr\u0161ina\\popravniprojekat\\autoservis\\classlibrary1\\meniji\\glavnimeni.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E300DC7-9AB1-49B9-815F-A37B33EAC211}|ClassLibrary1\\Prezentacija.csproj|solutionrelative:classlibrary1\\meniji\\glavnimeni.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{827F0F67-8BCE-4C2E-A26C-639E9F7538F6}|Domain\\Domain.csproj|c:\\users\\tsmla\\onedrive\\radna povr\u0161ina\\popravniprojekat\\autoservis\\domain\\modeli\\racun.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{827F0F67-8BCE-4C2E-A26C-639E9F7538F6}|Domain\\Domain.csproj|solutionrelative:domain\\modeli\\racun.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{827F0F67-8BCE-4C2E-A26C-639E9F7538F6}|Domain\\Domain.csproj|c:\\users\\tsmla\\onedrive\\radna povr\u0161ina\\popravniprojekat\\autoservis\\domain\\modeli\\korisnik.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{827F0F67-8BCE-4C2E-A26C-639E9F7538F6}|Domain\\Domain.csproj|solutionrelative:domain\\modeli\\korisnik.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E300DC7-9AB1-49B9-815F-A37B33EAC211}|ClassLibrary1\\Prezentacija.csproj|c:\\users\\tsmla\\onedrive\\radna povr\u0161ina\\popravniprojekat\\autoservis\\classlibrary1\\prezentacija.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7E300DC7-9AB1-49B9-815F-A37B33EAC211}|ClassLibrary1\\Prezentacija.csproj|solutionrelative:classlibrary1\\prezentacija.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40EE9DC5-4BDF-460C-B0A2-940B57F261C1}|Services\\Services.csproj|c:\\users\\tsmla\\onedrive\\radna povr\u0161ina\\popravniprojekat\\autoservis\\services\\autentifikacijaservis\\autentifikacioniservis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40EE9DC5-4BDF-460C-B0A2-940B57F261C1}|Services\\Services.csproj|solutionrelative:services\\autentifikacijaservis\\autentifikacioniservis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{827F0F67-8BCE-4C2E-A26C-639E9F7538F6}|Domain\\Domain.csproj|c:\\users\\tsmla\\onedrive\\radna povr\u0161ina\\popravniprojekat\\autoservis\\domain\\servisi\\iautentifikacioniservis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{827F0F67-8BCE-4C2E-A26C-639E9F7538F6}|Domain\\Domain.csproj|solutionrelative:domain\\servisi\\iautentifikacioniservis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{827F0F67-8BCE-4C2E-A26C-639E9F7538F6}|Domain\\Domain.csproj|c:\\users\\tsmla\\onedrive\\radna povr\u0161ina\\popravniprojekat\\autoservis\\domain\\servisi\\iprijem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{827F0F67-8BCE-4C2E-A26C-639E9F7538F6}|Domain\\Domain.csproj|solutionrelative:domain\\servisi\\iprijem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79D9A417-FD25-4FC2-8D70-0ADF76F7D895}|Database\\Database.csproj|c:\\users\\tsmla\\onedrive\\radna povr\u0161ina\\popravniprojekat\\autoservis\\database\\database.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{79D9A417-FD25-4FC2-8D70-0ADF76F7D895}|Database\\Database.csproj|solutionrelative:database\\database.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6684F1E1-BB5D-4247-B232-4F5C7A19EF28}|Application\\Application.csproj|c:\\users\\tsmla\\onedrive\\radna povr\u0161ina\\popravniprojekat\\autoservis\\application\\application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6684F1E1-BB5D-4247-B232-4F5C7A19EF28}|Application\\Application.csproj|solutionrelative:application\\application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B577CD-4504-4493-AF23-683689B4C0E2}|Tests\\Tests.csproj|c:\\users\\tsmla\\onedrive\\radna povr\u0161ina\\popravniprojekat\\autoservis\\tests\\testoviservisa\\testprijemservis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B577CD-4504-4493-AF23-683689B4C0E2}|Tests\\Tests.csproj|solutionrelative:tests\\testoviservisa\\testprijemservis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B577CD-4504-4493-AF23-683689B4C0E2}|Tests\\Tests.csproj|c:\\users\\tsmla\\onedrive\\radna povr\u0161ina\\popravniprojekat\\autoservis\\tests\\testoviservisa\\testservisprepodne.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B577CD-4504-4493-AF23-683689B4C0E2}|Tests\\Tests.csproj|solutionrelative:tests\\testoviservisa\\testservisprepodne.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B577CD-4504-4493-AF23-683689B4C0E2}|Tests\\Tests.csproj|c:\\users\\tsmla\\onedrive\\radna povr\u0161ina\\popravniprojekat\\autoservis\\tests\\testoviservisa\\testautentifikacioniservis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B577CD-4504-4493-AF23-683689B4C0E2}|Tests\\Tests.csproj|solutionrelative:tests\\testoviservisa\\testautentifikacioniservis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B577CD-4504-4493-AF23-683689B4C0E2}|Tests\\Tests.csproj|c:\\users\\tsmla\\onedrive\\radna povr\u0161ina\\popravniprojekat\\autoservis\\tests\\testovimodela\\testracun.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B577CD-4504-4493-AF23-683689B4C0E2}|Tests\\Tests.csproj|solutionrelative:tests\\testovimodela\\testracun.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B577CD-4504-4493-AF23-683689B4C0E2}|Tests\\Tests.csproj|c:\\users\\tsmla\\onedrive\\radna povr\u0161ina\\popravniprojekat\\autoservis\\tests\\testovimodela\\testvozilo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B577CD-4504-4493-AF23-683689B4C0E2}|Tests\\Tests.csproj|solutionrelative:tests\\testovimodela\\testvozilo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B577CD-4504-4493-AF23-683689B4C0E2}|Tests\\Tests.csproj|c:\\users\\tsmla\\onedrive\\radna povr\u0161ina\\popravniprojekat\\autoservis\\tests\\testovimodela\\testkorisnik.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B577CD-4504-4493-AF23-683689B4C0E2}|Tests\\Tests.csproj|solutionrelative:tests\\testovimodela\\testkorisnik.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40EE9DC5-4BDF-460C-B0A2-940B57F261C1}|Services\\Services.csproj|c:\\users\\tsmla\\onedrive\\radna povr\u0161ina\\popravniprojekat\\autoservis\\services\\naplataservisi\\servisprepodne.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40EE9DC5-4BDF-460C-B0A2-940B57F261C1}|Services\\Services.csproj|solutionrelative:services\\naplataservisi\\servisprepodne.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40EE9DC5-4BDF-460C-B0A2-940B57F261C1}|Services\\Services.csproj|c:\\users\\tsmla\\onedrive\\radna povr\u0161ina\\popravniprojekat\\autoservis\\services\\naplataservisi\\servisposlepodne.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40EE9DC5-4BDF-460C-B0A2-940B57F261C1}|Services\\Services.csproj|solutionrelative:services\\naplataservisi\\servisposlepodne.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40EE9DC5-4BDF-460C-B0A2-940B57F261C1}|Services\\Services.csproj|c:\\users\\tsmla\\onedrive\\radna povr\u0161ina\\popravniprojekat\\autoservis\\services\\loggerserivis\\loggerservis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40EE9DC5-4BDF-460C-B0A2-940B57F261C1}|Services\\Services.csproj|solutionrelative:services\\loggerserivis\\loggerservis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{827F0F67-8BCE-4C2E-A26C-639E9F7538F6}|Domain\\Domain.csproj|c:\\users\\tsmla\\onedrive\\radna povr\u0161ina\\popravniprojekat\\autoservis\\domain\\servisi\\inaplataservis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{827F0F67-8BCE-4C2E-A26C-639E9F7538F6}|Domain\\Domain.csproj|solutionrelative:domain\\servisi\\inaplataservis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{827F0F67-8BCE-4C2E-A26C-639E9F7538F6}|Domain\\Domain.csproj|c:\\users\\tsmla\\onedrive\\radna povr\u0161ina\\popravniprojekat\\autoservis\\domain\\servisi\\idogadjajservis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{827F0F67-8BCE-4C2E-A26C-639E9F7538F6}|Domain\\Domain.csproj|solutionrelative:domain\\servisi\\idogadjajservis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{827F0F67-8BCE-4C2E-A26C-639E9F7538F6}|Domain\\Domain.csproj|c:\\users\\tsmla\\onedrive\\radna povr\u0161ina\\popravniprojekat\\autoservis\\domain\\repozitorijumi\\ivozilorepozitorijum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{827F0F67-8BCE-4C2E-A26C-639E9F7538F6}|Domain\\Domain.csproj|solutionrelative:domain\\repozitorijumi\\ivozilorepozitorijum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{827F0F67-8BCE-4C2E-A26C-639E9F7538F6}|Domain\\Domain.csproj|c:\\users\\tsmla\\onedrive\\radna povr\u0161ina\\popravniprojekat\\autoservis\\domain\\repozitorijumi\\iracunzanaplaturepozitorijum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{827F0F67-8BCE-4C2E-A26C-639E9F7538F6}|Domain\\Domain.csproj|solutionrelative:domain\\repozitorijumi\\iracunzanaplaturepozitorijum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{827F0F67-8BCE-4C2E-A26C-639E9F7538F6}|Domain\\Domain.csproj|c:\\users\\tsmla\\onedrive\\radna povr\u0161ina\\popravniprojekat\\autoservis\\domain\\repozitorijumi\\ikorisnikrepozitorijum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{827F0F67-8BCE-4C2E-A26C-639E9F7538F6}|Domain\\Domain.csproj|solutionrelative:domain\\repozitorijumi\\ikorisnikrepozitorijum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{827F0F67-8BCE-4C2E-A26C-639E9F7538F6}|Domain\\Domain.csproj|c:\\users\\tsmla\\onedrive\\radna povr\u0161ina\\popravniprojekat\\autoservis\\domain\\enumeracije\\ulogaenum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{827F0F67-8BCE-4C2E-A26C-639E9F7538F6}|Domain\\Domain.csproj|solutionrelative:domain\\enumeracije\\ulogaenum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{827F0F67-8BCE-4C2E-A26C-639E9F7538F6}|Domain\\Domain.csproj|c:\\users\\tsmla\\onedrive\\radna povr\u0161ina\\popravniprojekat\\autoservis\\domain\\enumeracije\\tipvozilaenum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{827F0F67-8BCE-4C2E-A26C-639E9F7538F6}|Domain\\Domain.csproj|solutionrelative:domain\\enumeracije\\tipvozilaenum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{827F0F67-8BCE-4C2E-A26C-639E9F7538F6}|Domain\\Domain.csproj|c:\\users\\tsmla\\onedrive\\radna povr\u0161ina\\popravniprojekat\\autoservis\\domain\\enumeracije\\tipsmenaenum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{827F0F67-8BCE-4C2E-A26C-639E9F7538F6}|Domain\\Domain.csproj|solutionrelative:domain\\enumeracije\\tipsmenaenum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{827F0F67-8BCE-4C2E-A26C-639E9F7538F6}|Domain\\Domain.csproj|c:\\users\\tsmla\\onedrive\\radna povr\u0161ina\\popravniprojekat\\autoservis\\domain\\enumeracije\\tipevidencijeenum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{827F0F67-8BCE-4C2E-A26C-639E9F7538F6}|Domain\\Domain.csproj|solutionrelative:domain\\enumeracije\\tipevidencijeenum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{827F0F67-8BCE-4C2E-A26C-639E9F7538F6}|Domain\\Domain.csproj|c:\\users\\tsmla\\onedrive\\radna povr\u0161ina\\popravniprojekat\\autoservis\\domain\\bazapodataka\\tbp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{827F0F67-8BCE-4C2E-A26C-639E9F7538F6}|Domain\\Domain.csproj|solutionrelative:domain\\bazapodataka\\tbp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{827F0F67-8BCE-4C2E-A26C-639E9F7538F6}|Domain\\Domain.csproj|c:\\users\\tsmla\\onedrive\\radna povr\u0161ina\\popravniprojekat\\autoservis\\domain\\bazapodataka\\ibp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{827F0F67-8BCE-4C2E-A26C-639E9F7538F6}|Domain\\Domain.csproj|solutionrelative:domain\\bazapodataka\\ibp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79D9A417-FD25-4FC2-8D70-0ADF76F7D895}|Database\\Database.csproj|c:\\users\\tsmla\\onedrive\\radna povr\u0161ina\\popravniprojekat\\autoservis\\database\\repozitorijumi\\racunzanapraturepozitorijum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79D9A417-FD25-4FC2-8D70-0ADF76F7D895}|Database\\Database.csproj|solutionrelative:database\\repozitorijumi\\racunzanapraturepozitorijum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79D9A417-FD25-4FC2-8D70-0ADF76F7D895}|Database\\Database.csproj|c:\\users\\tsmla\\onedrive\\radna povr\u0161ina\\popravniprojekat\\autoservis\\database\\repozitorijumi\\korisnikrepozitorijum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79D9A417-FD25-4FC2-8D70-0ADF76F7D895}|Database\\Database.csproj|solutionrelative:database\\repozitorijumi\\korisnikrepozitorijum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Presentation\\Autentifikacija\\MeniZaAutentifikaciju.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Presentation\\Autentifikacija\\MeniZaAutentifikaciju.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{827F0F67-8BCE-4C2E-A26C-639E9F7538F6}|Domain\\Domain.csproj|c:\\users\\tsmla\\onedrive\\radna povr\u0161ina\\popravniprojekat\\autoservis\\domain\\domain.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{827F0F67-8BCE-4C2E-A26C-639E9F7538F6}|Domain\\Domain.csproj|solutionrelative:domain\\domain.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6684F1E1-BB5D-4247-B232-4F5C7A19EF28}|Application\\Application.csproj|c:\\users\\tsmla\\onedrive\\radna povr\u0161ina\\popravniprojekat\\autoservis\\application\\application.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{6684F1E1-BB5D-4247-B232-4F5C7A19EF28}|Application\\Application.csproj|solutionrelative:application\\application.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Presentation\\MenijiZaRadnike\\Menazder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Presentation\\MenijiZaRadnike\\Menazder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Presentation\\MenijiZaRadnike\\Mehanicar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Presentation\\MenijiZaRadnike\\Mehanicar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "JsonBP.cs",
+              "DocumentMoniker": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Database\\BazaPodataka\\JsonBP.cs",
+              "RelativeDocumentMoniker": "Database\\BazaPodataka\\JsonBP.cs",
+              "ToolTip": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Database\\BazaPodataka\\JsonBP.cs",
+              "RelativeToolTip": "Database\\BazaPodataka\\JsonBP.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAADcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T20:35:12.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MehanicarMeni.cs",
+              "DocumentMoniker": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\ClassLibrary1\\Meniji\\MehanicarMeni.cs",
+              "RelativeDocumentMoniker": "ClassLibrary1\\Meniji\\MehanicarMeni.cs",
+              "ToolTip": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\ClassLibrary1\\Meniji\\MehanicarMeni.cs",
+              "RelativeToolTip": "ClassLibrary1\\Meniji\\MehanicarMeni.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T01:29:06.247Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MenadzerMeni.cs",
+              "DocumentMoniker": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\ClassLibrary1\\Meniji\\MenadzerMeni.cs",
+              "RelativeDocumentMoniker": "ClassLibrary1\\Meniji\\MenadzerMeni.cs",
+              "ToolTip": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\ClassLibrary1\\Meniji\\MenadzerMeni.cs",
+              "RelativeToolTip": "ClassLibrary1\\Meniji\\MenadzerMeni.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowBgAAAB9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T01:29:32.966Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Application.csproj",
+              "DocumentMoniker": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Application\\Application.csproj",
+              "RelativeDocumentMoniker": "Application\\Application.csproj",
+              "ToolTip": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Application\\Application.csproj",
+              "RelativeToolTip": "Application\\Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-15T00:54:20.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "TestKorisnik.cs",
+              "DocumentMoniker": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Tests\\TestoviModela\\TestKorisnik.cs",
+              "RelativeDocumentMoniker": "Tests\\TestoviModela\\TestKorisnik.cs",
+              "ToolTip": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Tests\\TestoviModela\\TestKorisnik.cs",
+              "RelativeToolTip": "Tests\\TestoviModela\\TestKorisnik.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T00:36:14.072Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "VoziloRepozitorijum.cs",
+              "DocumentMoniker": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Database\\Repozitorijumi\\VoziloRepozitorijum.cs",
+              "RelativeDocumentMoniker": "Database\\Repozitorijumi\\VoziloRepozitorijum.cs",
+              "ToolTip": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Database\\Repozitorijumi\\VoziloRepozitorijum.cs",
+              "RelativeToolTip": "Database\\Repozitorijumi\\VoziloRepozitorijum.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAhwBMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T14:50:13.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Vozilo.cs",
+              "DocumentMoniker": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Domain\\Modeli\\Vozilo.cs",
+              "RelativeDocumentMoniker": "Domain\\Modeli\\Vozilo.cs",
+              "ToolTip": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Domain\\Modeli\\Vozilo.cs",
+              "RelativeToolTip": "Domain\\Modeli\\Vozilo.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAADwvxMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T03:37:40.658Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PrijemServis.cs",
+              "DocumentMoniker": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Services\\PrijemServ\\PrijemServis.cs",
+              "RelativeDocumentMoniker": "Services\\PrijemServ\\PrijemServis.cs",
+              "ToolTip": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Services\\PrijemServ\\PrijemServis.cs",
+              "RelativeToolTip": "Services\\PrijemServ\\PrijemServis.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAnwBcAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T21:50:55.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Application\\Program.cs",
+              "RelativeDocumentMoniker": "Application\\Program.cs",
+              "ToolTip": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Application\\Program.cs",
+              "RelativeToolTip": "Application\\Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAADEAAAByAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T18:04:46.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Domain.csproj",
+              "DocumentMoniker": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Domain\\Domain.csproj",
+              "RelativeDocumentMoniker": "Domain\\Domain.csproj",
+              "ToolTip": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Domain\\Domain.csproj",
+              "RelativeToolTip": "Domain\\Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-14T15:31:24.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AutentifikacioniServis.cs",
+              "DocumentMoniker": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Services\\AutentifikacijaServis\\AutentifikacioniServis.cs",
+              "RelativeDocumentMoniker": "Services\\AutentifikacijaServis\\AutentifikacioniServis.cs",
+              "ToolTip": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Services\\AutentifikacijaServis\\AutentifikacioniServis.cs",
+              "RelativeToolTip": "Services\\AutentifikacijaServis\\AutentifikacioniServis.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAowAcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T15:00:45.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IAutentifikacioniServis.cs",
+              "DocumentMoniker": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Domain\\Servisi\\IAutentifikacioniServis.cs",
+              "RelativeDocumentMoniker": "Domain\\Servisi\\IAutentifikacioniServis.cs",
+              "ToolTip": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Domain\\Servisi\\IAutentifikacioniServis.cs",
+              "RelativeToolTip": "Domain\\Servisi\\IAutentifikacioniServis.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T15:37:10.282Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IPrijem.cs",
+              "DocumentMoniker": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Domain\\Servisi\\IPrijem.cs",
+              "RelativeDocumentMoniker": "Domain\\Servisi\\IPrijem.cs",
+              "ToolTip": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Domain\\Servisi\\IPrijem.cs",
+              "RelativeToolTip": "Domain\\Servisi\\IPrijem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T21:55:12.545Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Korisnik.cs",
+              "DocumentMoniker": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Domain\\Modeli\\Korisnik.cs",
+              "RelativeDocumentMoniker": "Domain\\Modeli\\Korisnik.cs",
+              "ToolTip": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Domain\\Modeli\\Korisnik.cs",
+              "RelativeToolTip": "Domain\\Modeli\\Korisnik.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAiwA4AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T03:17:57.336Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Racun.cs",
+              "DocumentMoniker": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Domain\\Modeli\\Racun.cs",
+              "RelativeDocumentMoniker": "Domain\\Modeli\\Racun.cs",
+              "ToolTip": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Domain\\Modeli\\Racun.cs",
+              "RelativeToolTip": "Domain\\Modeli\\Racun.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T03:38:16.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GlavniMeni.cs",
+              "DocumentMoniker": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\ClassLibrary1\\Meniji\\GlavniMeni.cs",
+              "RelativeDocumentMoniker": "ClassLibrary1\\Meniji\\GlavniMeni.cs",
+              "ToolTip": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\ClassLibrary1\\Meniji\\GlavniMeni.cs",
+              "RelativeToolTip": "ClassLibrary1\\Meniji\\GlavniMeni.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T00:57:41.976Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Prezentacija.csproj",
+              "DocumentMoniker": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\ClassLibrary1\\Prezentacija.csproj",
+              "RelativeDocumentMoniker": "ClassLibrary1\\Prezentacija.csproj",
+              "ToolTip": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\ClassLibrary1\\Prezentacija.csproj",
+              "RelativeToolTip": "ClassLibrary1\\Prezentacija.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-15T01:22:40.39Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "TestPrijemServis.cs",
+              "DocumentMoniker": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Tests\\TestoviServisa\\TestPrijemServis.cs",
+              "RelativeDocumentMoniker": "Tests\\TestoviServisa\\TestPrijemServis.cs",
+              "ToolTip": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Tests\\TestoviServisa\\TestPrijemServis.cs",
+              "RelativeToolTip": "Tests\\TestoviServisa\\TestPrijemServis.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T00:40:13.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "TestRacun.cs",
+              "DocumentMoniker": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Tests\\TestoviModela\\TestRacun.cs",
+              "RelativeDocumentMoniker": "Tests\\TestoviModela\\TestRacun.cs",
+              "ToolTip": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Tests\\TestoviModela\\TestRacun.cs",
+              "RelativeToolTip": "Tests\\TestoviModela\\TestRacun.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T00:38:27.66Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "TestVozilo.cs",
+              "DocumentMoniker": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Tests\\TestoviModela\\TestVozilo.cs",
+              "RelativeDocumentMoniker": "Tests\\TestoviModela\\TestVozilo.cs",
+              "ToolTip": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Tests\\TestoviModela\\TestVozilo.cs",
+              "RelativeToolTip": "Tests\\TestoviModela\\TestVozilo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T00:38:37.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IDogadjajServis.cs",
+              "DocumentMoniker": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Domain\\Servisi\\IDogadjajServis.cs",
+              "RelativeDocumentMoniker": "Domain\\Servisi\\IDogadjajServis.cs",
+              "ToolTip": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Domain\\Servisi\\IDogadjajServis.cs",
+              "RelativeToolTip": "Domain\\Servisi\\IDogadjajServis.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T15:38:41.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Database.csproj",
+              "DocumentMoniker": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Database\\Database.csproj",
+              "RelativeDocumentMoniker": "Database\\Database.csproj",
+              "ToolTip": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Database\\Database.csproj",
+              "RelativeToolTip": "Database\\Database.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-14T14:42:50.369Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "TestAutentifikacioniServis.cs",
+              "DocumentMoniker": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Tests\\TestoviServisa\\TestAutentifikacioniServis.cs",
+              "RelativeDocumentMoniker": "Tests\\TestoviServisa\\TestAutentifikacioniServis.cs",
+              "ToolTip": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Tests\\TestoviServisa\\TestAutentifikacioniServis.cs",
+              "RelativeToolTip": "Tests\\TestoviServisa\\TestAutentifikacioniServis.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAIBJwC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T00:39:22.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "TestServisPrePodne.cs",
+              "DocumentMoniker": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Tests\\TestoviServisa\\TestServisPrePodne.cs",
+              "RelativeDocumentMoniker": "Tests\\TestoviServisa\\TestServisPrePodne.cs",
+              "ToolTip": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Tests\\TestoviServisa\\TestServisPrePodne.cs",
+              "RelativeToolTip": "Tests\\TestoviServisa\\TestServisPrePodne.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAcwCEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T00:39:52.433Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "INaplataServis.cs",
+              "DocumentMoniker": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Domain\\Servisi\\INaplataServis.cs",
+              "RelativeDocumentMoniker": "Domain\\Servisi\\INaplataServis.cs",
+              "ToolTip": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Domain\\Servisi\\INaplataServis.cs",
+              "RelativeToolTip": "Domain\\Servisi\\INaplataServis.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T15:45:44.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "LoggerServis.cs",
+              "DocumentMoniker": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Services\\LoggerSerivis\\LoggerServis.cs",
+              "RelativeDocumentMoniker": "Services\\LoggerSerivis\\LoggerServis.cs",
+              "ToolTip": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Services\\LoggerSerivis\\LoggerServis.cs",
+              "RelativeToolTip": "Services\\LoggerSerivis\\LoggerServis.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAowCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T21:42:37.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ServisPoslePodne.cs",
+              "DocumentMoniker": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Services\\NaplataServisi\\ServisPoslePodne.cs",
+              "RelativeDocumentMoniker": "Services\\NaplataServisi\\ServisPoslePodne.cs",
+              "ToolTip": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Services\\NaplataServisi\\ServisPoslePodne.cs",
+              "RelativeToolTip": "Services\\NaplataServisi\\ServisPoslePodne.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAA1wDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T16:00:14.05Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ServisPrePodne.cs",
+              "DocumentMoniker": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Services\\NaplataServisi\\ServisPrePodne.cs",
+              "RelativeDocumentMoniker": "Services\\NaplataServisi\\ServisPrePodne.cs",
+              "ToolTip": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Services\\NaplataServisi\\ServisPrePodne.cs",
+              "RelativeToolTip": "Services\\NaplataServisi\\ServisPrePodne.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwCsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T16:00:01.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IVoziloRepozitorijum.cs",
+              "DocumentMoniker": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Domain\\Repozitorijumi\\IVoziloRepozitorijum.cs",
+              "RelativeDocumentMoniker": "Domain\\Repozitorijumi\\IVoziloRepozitorijum.cs",
+              "ToolTip": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Domain\\Repozitorijumi\\IVoziloRepozitorijum.cs",
+              "RelativeToolTip": "Domain\\Repozitorijumi\\IVoziloRepozitorijum.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T16:29:39.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "IRacunZaNaplatuRepozitorijum.cs",
+              "DocumentMoniker": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Domain\\Repozitorijumi\\IRacunZaNaplatuRepozitorijum.cs",
+              "RelativeDocumentMoniker": "Domain\\Repozitorijumi\\IRacunZaNaplatuRepozitorijum.cs",
+              "ToolTip": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Domain\\Repozitorijumi\\IRacunZaNaplatuRepozitorijum.cs",
+              "RelativeToolTip": "Domain\\Repozitorijumi\\IRacunZaNaplatuRepozitorijum.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T16:30:02.78Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "IkorisnikRepozitorijum.cs",
+              "DocumentMoniker": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Domain\\Repozitorijumi\\IkorisnikRepozitorijum.cs",
+              "RelativeDocumentMoniker": "Domain\\Repozitorijumi\\IkorisnikRepozitorijum.cs",
+              "ToolTip": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Domain\\Repozitorijumi\\IkorisnikRepozitorijum.cs",
+              "RelativeToolTip": "Domain\\Repozitorijumi\\IkorisnikRepozitorijum.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T15:32:40.585Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "UlogaEnum.cs",
+              "DocumentMoniker": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Domain\\Enumeracije\\UlogaEnum.cs",
+              "RelativeDocumentMoniker": "Domain\\Enumeracije\\UlogaEnum.cs",
+              "ToolTip": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Domain\\Enumeracije\\UlogaEnum.cs",
+              "RelativeToolTip": "Domain\\Enumeracije\\UlogaEnum.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T03:03:28.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "TipVozilaEnum.cs",
+              "DocumentMoniker": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Domain\\Enumeracije\\TipVozilaEnum.cs",
+              "RelativeDocumentMoniker": "Domain\\Enumeracije\\TipVozilaEnum.cs",
+              "ToolTip": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Domain\\Enumeracije\\TipVozilaEnum.cs",
+              "RelativeToolTip": "Domain\\Enumeracije\\TipVozilaEnum.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T03:05:16.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "TipSmenaEnum.cs",
+              "DocumentMoniker": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Domain\\Enumeracije\\TipSmenaEnum.cs",
+              "RelativeDocumentMoniker": "Domain\\Enumeracije\\TipSmenaEnum.cs",
+              "ToolTip": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Domain\\Enumeracije\\TipSmenaEnum.cs",
+              "RelativeToolTip": "Domain\\Enumeracije\\TipSmenaEnum.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T03:08:11.69Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "TipEvidencijeEnum.cs",
+              "DocumentMoniker": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Domain\\Enumeracije\\TipEvidencijeEnum.cs",
+              "RelativeDocumentMoniker": "Domain\\Enumeracije\\TipEvidencijeEnum.cs",
+              "ToolTip": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Domain\\Enumeracije\\TipEvidencijeEnum.cs",
+              "RelativeToolTip": "Domain\\Enumeracije\\TipEvidencijeEnum.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T03:08:00.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "TBP.cs",
+              "DocumentMoniker": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Domain\\BazaPodataka\\TBP.cs",
+              "RelativeDocumentMoniker": "Domain\\BazaPodataka\\TBP.cs",
+              "ToolTip": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Domain\\BazaPodataka\\TBP.cs",
+              "RelativeToolTip": "Domain\\BazaPodataka\\TBP.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T20:40:47.462Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "IBP.cs",
+              "DocumentMoniker": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Domain\\BazaPodataka\\IBP.cs",
+              "RelativeDocumentMoniker": "Domain\\BazaPodataka\\IBP.cs",
+              "ToolTip": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Domain\\BazaPodataka\\IBP.cs",
+              "RelativeToolTip": "Domain\\BazaPodataka\\IBP.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T20:40:35.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "RacunZaNapratuRepozitorijum.cs",
+              "DocumentMoniker": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Database\\Repozitorijumi\\RacunZaNapratuRepozitorijum.cs",
+              "RelativeDocumentMoniker": "Database\\Repozitorijumi\\RacunZaNapratuRepozitorijum.cs",
+              "ToolTip": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Database\\Repozitorijumi\\RacunZaNapratuRepozitorijum.cs",
+              "RelativeToolTip": "Database\\Repozitorijumi\\RacunZaNapratuRepozitorijum.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAQwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T14:50:28.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "KorisnikRepozitorijum.cs",
+              "DocumentMoniker": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Database\\Repozitorijumi\\KorisnikRepozitorijum.cs",
+              "RelativeDocumentMoniker": "Database\\Repozitorijumi\\KorisnikRepozitorijum.cs",
+              "ToolTip": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Database\\Repozitorijumi\\KorisnikRepozitorijum.cs",
+              "RelativeToolTip": "Database\\Repozitorijumi\\KorisnikRepozitorijum.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T14:49:48.182Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Mehanicar.cs",
+              "DocumentMoniker": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Presentation\\MenijiZaRadnike\\Mehanicar.cs",
+              "RelativeDocumentMoniker": "Presentation\\MenijiZaRadnike\\Mehanicar.cs",
+              "ToolTip": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Presentation\\MenijiZaRadnike\\Mehanicar.cs",
+              "RelativeToolTip": "Presentation\\MenijiZaRadnike\\Mehanicar.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T23:33:36.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "MeniZaAutentifikaciju.cs",
+              "DocumentMoniker": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Presentation\\Autentifikacija\\MeniZaAutentifikaciju.cs",
+              "RelativeDocumentMoniker": "Presentation\\Autentifikacija\\MeniZaAutentifikaciju.cs",
+              "ToolTip": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Presentation\\Autentifikacija\\MeniZaAutentifikaciju.cs",
+              "RelativeToolTip": "Presentation\\Autentifikacija\\MeniZaAutentifikaciju.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T23:32:33.72Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Menazder.cs",
+              "DocumentMoniker": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Presentation\\MenijiZaRadnike\\Menazder.cs",
+              "RelativeDocumentMoniker": "Presentation\\MenijiZaRadnike\\Menazder.cs",
+              "ToolTip": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Presentation\\MenijiZaRadnike\\Menazder.cs",
+              "RelativeToolTip": "Presentation\\MenijiZaRadnike\\Menazder.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T23:33:22.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Domain",
+              "DocumentMoniker": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Domain\\Domain.csproj",
+              "RelativeDocumentMoniker": "Domain\\Domain.csproj",
+              "ToolTip": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Domain\\Domain.csproj",
+              "RelativeToolTip": "Domain\\Domain.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-15T00:00:16.365Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Application",
+              "DocumentMoniker": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Application\\Application.csproj",
+              "RelativeDocumentMoniker": "Application\\Application.csproj",
+              "ToolTip": "C:\\Users\\TSMLa\\OneDrive\\Radna povr\u0161ina\\popravniProjekat\\AutoServis\\Application\\Application.csproj",
+              "RelativeToolTip": "Application\\Application.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-14T17:54:59.605Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

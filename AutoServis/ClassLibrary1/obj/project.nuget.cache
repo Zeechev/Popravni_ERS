@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "7tIClC9iQMk=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\TSMLa\\OneDrive\\Radna površina\\popravniProjekat\\AutoServis\\ClassLibrary1\\Prezentacija.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\TSMLa\\.nuget\\packages\\newtonsoft.json\\13.0.1\\newtonsoft.json.13.0.1.nupkg.sha512",
+    "C:\\Users\\TSMLa\\.nuget\\packages\\newtonsoft.json.bson\\1.0.3\\newtonsoft.json.bson.1.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}
